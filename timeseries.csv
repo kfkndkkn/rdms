@@ -5437,6 +5437,18 @@ CTBT Lembang,2026-12-29 13:00,35.98
 CTBT Lembang,2026-12-29 14:00,35.55
 CTBT Lembang,2026-12-29 15:00,36.72
 CTBT Lembang,2026-12-29 16:00,37.21
+CTBT Lembang,2026-12-29 17:00,37.37
+CTBT Lembang,2026-12-29 18:00,37.4
+CTBT Lembang,2026-12-29 19:00,38.87
+CTBT Lembang,2026-12-29 20:00,38.48
+CTBT Lembang,2026-12-29 21:00,36.58
+CTBT Lembang,2026-12-29 22:00,38.78
+CTBT Lembang,2026-12-29 23:00,38.72
+CTBT Lembang,2026-12-30 00:00,38.18
+CTBT Lembang,2026-12-30 01:00,38.59
+CTBT Lembang,2026-12-30 02:00,39.51
+CTBT Lembang,2026-12-30 03:00,39.17
+CTBT Lembang,2026-12-30 04:00,39.07
 KNS-1,2026-02-20 13:00,29.0
 KNS-1,2026-02-20 14:00,29.5
 KNS-1,2026-02-20 15:00,30.7
@@ -12905,6 +12917,18 @@ KNS-1,2026-12-29 13:00,42.8
 KNS-1,2026-12-29 14:00,35.9
 KNS-1,2026-12-29 15:00,38.4
 KNS-1,2026-12-29 16:00,42.4
+KNS-1,2026-12-29 17:00,37.2
+KNS-1,2026-12-29 18:00,36.0
+KNS-1,2026-12-29 19:00,35.9
+KNS-1,2026-12-29 20:00,34.8
+KNS-1,2026-12-29 21:00,35.6
+KNS-1,2026-12-29 22:00,36.0
+KNS-1,2026-12-29 23:00,34.8
+KNS-1,2026-12-30 00:00,35.0
+KNS-1,2026-12-30 01:00,34.0
+KNS-1,2026-12-30 02:00,34.4
+KNS-1,2026-12-30 03:00,35.3
+KNS-1,2026-12-30 04:00,35.0
 KNS-4,2026-02-20 13:00,37.6
 KNS-4,2026-02-20 14:00,38.7
 KNS-4,2026-02-20 15:00,39.0
@@ -20340,6 +20364,18 @@ KNS-4,2026-12-29 13:00,40.5
 KNS-4,2026-12-29 14:00,40.6
 KNS-4,2026-12-29 15:00,40.0
 KNS-4,2026-12-29 16:00,39.9
+KNS-4,2026-12-29 17:00,40.0
+KNS-4,2026-12-29 18:00,40.1
+KNS-4,2026-12-29 19:00,40.1
+KNS-4,2026-12-29 20:00,39.6
+KNS-4,2026-12-29 21:00,41.9
+KNS-4,2026-12-29 22:00,42.8
+KNS-4,2026-12-29 23:00,40.2
+KNS-4,2026-12-30 00:00,41.2
+KNS-4,2026-12-30 01:00,41.6
+KNS-4,2026-12-30 02:00,42.2
+KNS-4,2026-12-30 03:00,43.9
+KNS-4,2026-12-30 04:00,42.6
 St.Geof.Kls.III Banjarnegara,2026-02-20 13:00,22.12
 St.Geof.Kls.III Banjarnegara,2026-02-20 14:00,21.91
 St.Geof.Kls.III Banjarnegara,2026-02-20 15:00,23.14
@@ -27832,6 +27868,18 @@ St.Geof.Kls.III Banjarnegara,2026-12-29 13:00,20.31
 St.Geof.Kls.III Banjarnegara,2026-12-29 14:00,23.34
 St.Geof.Kls.III Banjarnegara,2026-12-29 15:00,28.5
 St.Geof.Kls.III Banjarnegara,2026-12-29 16:00,22.49
+St.Geof.Kls.III Banjarnegara,2026-12-29 17:00,19.25
+St.Geof.Kls.III Banjarnegara,2026-12-29 18:00,20.41
+St.Geof.Kls.III Banjarnegara,2026-12-29 19:00,20.09
+St.Geof.Kls.III Banjarnegara,2026-12-29 20:00,19.28
+St.Geof.Kls.III Banjarnegara,2026-12-29 21:00,20.86
+St.Geof.Kls.III Banjarnegara,2026-12-29 22:00,22.84
+St.Geof.Kls.III Banjarnegara,2026-12-29 23:00,21.34
+St.Geof.Kls.III Banjarnegara,2026-12-30 00:00,30.08
+St.Geof.Kls.III Banjarnegara,2026-12-30 01:00,33.17
+St.Geof.Kls.III Banjarnegara,2026-12-30 02:00,31.61
+St.Geof.Kls.III Banjarnegara,2026-12-30 03:00,29.79
+St.Geof.Kls.III Banjarnegara,2026-12-30 04:00,25.87
 St.Mteo.Kls I Pekanbaru,2026-02-20 13:00,27.7
 St.Mteo.Kls I Pekanbaru,2026-02-20 14:00,27.8
 St.Mteo.Kls I Pekanbaru,2026-02-20 15:00,28.0
@@ -35253,6 +35301,7 @@ St.Mteo.Kls I Pekanbaru,2026-12-29 13:00,30.1
 St.Mteo.Kls I Pekanbaru,2026-12-29 14:00,32.6
 St.Mteo.Kls I Pekanbaru,2026-12-29 15:00,31.7
 St.Mteo.Kls I Pekanbaru,2026-12-29 16:00,30.7
+St.Mteo.Kls I Pekanbaru,2026-12-29 17:00,31.2
 St.Mteo.Kls.I Gorontalo,2026-02-20 13:00,32.1
 St.Mteo.Kls.I Gorontalo,2026-02-20 14:00,31.7
 St.Mteo.Kls.I Gorontalo,2026-02-20 15:00,32.1
@@ -48787,6 +48836,18 @@ St.Mteo.Kls.III Bengkulu,2026-12-29 13:00,37.0
 St.Mteo.Kls.III Bengkulu,2026-12-29 14:00,38.0
 St.Mteo.Kls.III Bengkulu,2026-12-29 15:00,37.5
 St.Mteo.Kls.III Bengkulu,2026-12-29 16:00,37.4
+St.Mteo.Kls.III Bengkulu,2026-12-29 17:00,38.2
+St.Mteo.Kls.III Bengkulu,2026-12-29 18:00,37.3
+St.Mteo.Kls.III Bengkulu,2026-12-29 19:00,38.1
+St.Mteo.Kls.III Bengkulu,2026-12-29 20:00,38.3
+St.Mteo.Kls.III Bengkulu,2026-12-29 21:00,38.4
+St.Mteo.Kls.III Bengkulu,2026-12-29 22:00,39.0
+St.Mteo.Kls.III Bengkulu,2026-12-29 23:00,40.0
+St.Mteo.Kls.III Bengkulu,2026-12-30 00:00,41.1
+St.Mteo.Kls.III Bengkulu,2026-12-30 01:00,40.0
+St.Mteo.Kls.III Bengkulu,2026-12-30 02:00,38.5
+St.Mteo.Kls.III Bengkulu,2026-12-30 03:00,38.6
+St.Mteo.Kls.III Bengkulu,2026-12-30 04:00,38.2
 St.Mteo.Kls.III Cilacap,2026-02-20 13:00,19.9
 St.Mteo.Kls.III Cilacap,2026-02-20 14:00,20.4
 St.Mteo.Kls.III Cilacap,2026-02-20 15:00,21.7
@@ -56262,6 +56323,18 @@ St.Mteo.Kls.III Cilacap,2026-12-29 13:00,25.5
 St.Mteo.Kls.III Cilacap,2026-12-29 14:00,24.7
 St.Mteo.Kls.III Cilacap,2026-12-29 15:00,25.0
 St.Mteo.Kls.III Cilacap,2026-12-29 16:00,25.2
+St.Mteo.Kls.III Cilacap,2026-12-29 17:00,25.4
+St.Mteo.Kls.III Cilacap,2026-12-29 18:00,25.0
+St.Mteo.Kls.III Cilacap,2026-12-29 19:00,24.8
+St.Mteo.Kls.III Cilacap,2026-12-29 20:00,24.9
+St.Mteo.Kls.III Cilacap,2026-12-29 21:00,24.7
+St.Mteo.Kls.III Cilacap,2026-12-29 22:00,24.7
+St.Mteo.Kls.III Cilacap,2026-12-29 23:00,24.7
+St.Mteo.Kls.III Cilacap,2026-12-30 00:00,25.4
+St.Mteo.Kls.III Cilacap,2026-12-30 01:00,27.9
+St.Mteo.Kls.III Cilacap,2026-12-30 02:00,30.2
+St.Mteo.Kls.III Cilacap,2026-12-30 03:00,28.9
+St.Mteo.Kls.III Cilacap,2026-12-30 04:00,26.6
 St.Mteo.Kls.III Sintang,2026-02-20 13:00,23.8
 St.Mteo.Kls.III Sintang,2026-02-20 14:00,24.1
 St.Mteo.Kls.III Sintang,2026-02-20 15:00,23.4
@@ -63719,6 +63792,18 @@ St.Mteo.Kls.III Sintang,2026-12-29 13:00,22.6
 St.Mteo.Kls.III Sintang,2026-12-29 14:00,22.7
 St.Mteo.Kls.III Sintang,2026-12-29 15:00,21.9
 St.Mteo.Kls.III Sintang,2026-12-29 16:00,22.1
+St.Mteo.Kls.III Sintang,2026-12-29 17:00,22.0
+St.Mteo.Kls.III Sintang,2026-12-29 18:00,22.0
+St.Mteo.Kls.III Sintang,2026-12-29 19:00,22.7
+St.Mteo.Kls.III Sintang,2026-12-29 20:00,23.1
+St.Mteo.Kls.III Sintang,2026-12-29 21:00,23.3
+St.Mteo.Kls.III Sintang,2026-12-29 22:00,24.5
+St.Mteo.Kls.III Sintang,2026-12-29 23:00,24.4
+St.Mteo.Kls.III Sintang,2026-12-30 00:00,28.7
+St.Mteo.Kls.III Sintang,2026-12-30 01:00,29.9
+St.Mteo.Kls.III Sintang,2026-12-30 02:00,30.1
+St.Mteo.Kls.III Sintang,2026-12-30 03:00,28.9
+St.Mteo.Kls.III Sintang,2026-12-30 04:00,25.4
 St.Mteo.Kls.III Tana Toraja,2026-02-20 13:00,58.2
 St.Mteo.Kls.III Tana Toraja,2026-02-20 14:00,58.2
 St.Mteo.Kls.III Tana Toraja,2026-02-20 15:00,57.2
@@ -71193,6 +71278,18 @@ St.Mteo.Kls.III Tana Toraja,2026-12-29 13:00,33.8
 St.Mteo.Kls.III Tana Toraja,2026-12-29 14:00,37.7
 St.Mteo.Kls.III Tana Toraja,2026-12-29 15:00,36.8
 St.Mteo.Kls.III Tana Toraja,2026-12-29 16:00,35.0
+St.Mteo.Kls.III Tana Toraja,2026-12-29 17:00,35.5
+St.Mteo.Kls.III Tana Toraja,2026-12-29 18:00,35.2
+St.Mteo.Kls.III Tana Toraja,2026-12-29 19:00,33.9
+St.Mteo.Kls.III Tana Toraja,2026-12-29 20:00,33.8
+St.Mteo.Kls.III Tana Toraja,2026-12-29 21:00,33.7
+St.Mteo.Kls.III Tana Toraja,2026-12-29 22:00,33.8
+St.Mteo.Kls.III Tana Toraja,2026-12-29 23:00,34.2
+St.Mteo.Kls.III Tana Toraja,2026-12-30 00:00,35.4
+St.Mteo.Kls.III Tana Toraja,2026-12-30 01:00,37.7
+St.Mteo.Kls.III Tana Toraja,2026-12-30 02:00,37.3
+St.Mteo.Kls.III Tana Toraja,2026-12-30 03:00,35.7
+St.Mteo.Kls.III Tana Toraja,2026-12-30 04:00,34.6
 St.Mteo.Kls.III Tanjung Pinang,2026-02-20 13:00,61.5
 St.Mteo.Kls.III Tanjung Pinang,2026-02-20 14:00,61.3
 St.Mteo.Kls.III Tanjung Pinang,2026-02-20 15:00,61.5
@@ -78685,6 +78782,18 @@ St.Mteo.Kls.III Tanjung Pinang,2026-12-29 13:00,44.8
 St.Mteo.Kls.III Tanjung Pinang,2026-12-29 14:00,44.8
 St.Mteo.Kls.III Tanjung Pinang,2026-12-29 15:00,44.5
 St.Mteo.Kls.III Tanjung Pinang,2026-12-29 16:00,44.7
+St.Mteo.Kls.III Tanjung Pinang,2026-12-29 17:00,44.2
+St.Mteo.Kls.III Tanjung Pinang,2026-12-29 18:00,43.3
+St.Mteo.Kls.III Tanjung Pinang,2026-12-29 19:00,44.1
+St.Mteo.Kls.III Tanjung Pinang,2026-12-29 20:00,44.3
+St.Mteo.Kls.III Tanjung Pinang,2026-12-29 21:00,44.0
+St.Mteo.Kls.III Tanjung Pinang,2026-12-29 22:00,44.3
+St.Mteo.Kls.III Tanjung Pinang,2026-12-29 23:00,44.0
+St.Mteo.Kls.III Tanjung Pinang,2026-12-30 00:00,44.4
+St.Mteo.Kls.III Tanjung Pinang,2026-12-30 01:00,44.2
+St.Mteo.Kls.III Tanjung Pinang,2026-12-30 02:00,43.9
+St.Mteo.Kls.III Tanjung Pinang,2026-12-30 03:00,44.5
+St.Mteo.Kls.III Tanjung Pinang,2026-12-30 04:00,44.3
 St.Mteo.Kls.III Tapanuli Tengah,2026-02-20 13:00,24.9
 St.Mteo.Kls.III Tapanuli Tengah,2026-02-20 14:00,25.3
 St.Mteo.Kls.III Tapanuli Tengah,2026-02-20 15:00,25.6
@@ -86170,6 +86279,18 @@ St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 13:00,17.6
 St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 14:00,17.6
 St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 15:00,17.6
 St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 16:00,17.1
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 17:00,17.3
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 18:00,17.3
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 19:00,17.2
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 20:00,17.5
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 21:00,17.6
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 22:00,17.6
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-29 23:00,17.8
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-30 00:00,17.9
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-30 01:00,18.2
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-30 02:00,18.5
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-30 03:00,18.5
+St.Mteo.Kls.III Tapanuli Tengah,2026-12-30 04:00,18.4
 BRIN KSE Achmad Baiquni Yogyakarta,12/23/2026 04:00,46.61
 BRIN KSE Achmad Baiquni Yogyakarta,12/23/2026 05:00,46.93
 BRIN KSE Achmad Baiquni Yogyakarta,12/23/2026 06:00,47.01
